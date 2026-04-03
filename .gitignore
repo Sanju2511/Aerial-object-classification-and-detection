@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/
+.venv/
+venv/
+artifacts/tmp/
+*.cache
+yolov8n.pt

@@ -1,0 +1,26 @@
+image_path,actual_label,predicted_label,confidence
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/00083b384685315d_jpg.rf.abfd1b2cc8c681777bae66d5327bb9ea.jpg,bird,bird,0.72211
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/00188d7f40a84793_jpg.rf.7f9da2b662dc236fbdcc1f22d8e0983e.jpg,bird,bird,0.94386
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0028adf0e92c3da2_jpg.rf.48c97d30547a46e83abcbd1bf801c72f.jpg,bird,bird,0.97908
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/00347cbbeed4bedb_jpg.rf.aa19c9a7a22d76f8539ca12ac7cb82d5.jpg,bird,bird,0.77886
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/004cc8de466969bc_jpg.rf.ca1ffa31f30a92a3987e689583983973.jpg,bird,bird,0.70133
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/006ce62a72df4dd4_jpg.rf.8f8e7b6e9a26a01be91ea1b7dc4011d2.jpg,bird,bird,0.64218
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/006f6769070fc876_jpg.rf.bda2b07a999cd589936497151e0d009f.jpg,bird,bird,0.76853
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/007321d46c4b8ffe_jpg.rf.bdea1bdbdba77545bc506d5f7a6cd306.jpg,bird,drone,0.58569
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0078fb03bcd9e384_jpg.rf.66436160110f8810912498e51e53f8ea.jpg,bird,bird,0.55995
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0085fed0b90de5ba_jpg.rf.ace2ac82f6145bc68aef8c8a9cdd74bb.jpg,bird,bird,0.77344
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/00bbef88f4ee0a65_jpg.rf.fe5638a88671d9eda0175a3810aaa38a.jpg,bird,bird,0.9315
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/00ddd713b6f26a17_jpg.rf.0756de13413d353595f8a65e9300b032.jpg,bird,bird,0.74644
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/010e0f9a46b7c711_jpg.rf.58061cfedac658fb4b47b67caea66a40.jpg,bird,bird,0.62723
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/011016400d8e9c2f_jpg.rf.94c6c04498e7bce4b31d093e1d3b0e92.jpg,bird,bird,0.96126
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/01d886ab21630a59_jpg.rf.ee35a5536028b87e8c1daa0e0ae9ed06.jpg,bird,bird,0.77893
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0228e26f56a4f301_jpg.rf.99d883577d4466fe2e9d94cb690c4f3c.jpg,bird,bird,0.90955
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/02670791de1cb5c2_jpg.rf.36f211192df86c493798834566acb752.jpg,bird,bird,0.73838
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/02920d485acc2e5e_jpg.rf.ed75b6b1a742ac9388c0927b028d6058.jpg,bird,bird,0.82109
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/02adaa4808969cdb_jpg.rf.55cd70dd875a081722f05cf3c92d1604.jpg,bird,bird,0.73905
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/02c190e7c69de307_jpg.rf.91cb97da2d82a32bfe1205aee096e3fa.jpg,bird,bird,0.70343
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/02c778b110d26856_jpg.rf.92116dd3d174027d06064bdc44bb521b.jpg,bird,bird,0.64685
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/03109e9d5e357cb3_jpg.rf.f21707c59f10e141da909fad3f4612df.jpg,bird,bird,0.76342
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0332627ee6c51e95_jpg.rf.a1258b27cf9ece82cdc34738320d6ea9.jpg,bird,bird,0.89074
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0348c929ccc57ada_jpg.rf.67359fde05abe9009c0539972fb10ade.jpg,bird,bird,0.73966
+/Users/sanjay/Documents/New project/Aerial Object Classification & Detection/classification_dataset/test/bird/0368f213408a35f4_jpg.rf.8ba996debeb29fcd1f39f974b15dad71.jpg,bird,bird,0.62436

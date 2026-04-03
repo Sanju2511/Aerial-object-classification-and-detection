@@ -1,0 +1,2 @@
+"""Aerial object classification package."""
+
