@@ -6,7 +6,7 @@ A reliable classifier helps route potential intrusions for faster human review w
 
 ## Project Introduction
 This project builds an end-to-end deep learning workflow for binary image classification on aerial imagery using Bird and Drone classes.
-The repository includes data preparation, model training, evaluation, artifact saving, and a Streamlit prediction app.
+The work includes data preparation, model training, evaluation, saved results, and a Streamlit prediction app.
 
 ## Objective
 The objective is to classify aerial objects accurately and compare a custom CNN with a transfer-learning-based architecture to select the most deployment-ready model.

@@ -65,4 +65,4 @@ Status: Complete
 
 - The Streamlit app imports successfully and is ready to run locally with `python3 -m streamlit run app.py`.
 - Port binding could not be tested inside the sandboxed environment, but the app code and model-loading path were validated.
-- The notebook structure has been aligned to the earlier capstone-style submissions.
+- The notebook has been arranged in the same detailed style as the earlier project submissions.

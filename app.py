@@ -43,7 +43,7 @@ st.write(
     "If YOLOv8 detection weights are available, you can also run bounding-box detection."
 )
 st.caption(
-    f"The classification tab uses an uncertainty safeguard: predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are flagged as uncertain."
+    f"In the classification tab, predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are marked for manual review."
 )
 
 available_models = sorted(CHECKPOINTS_DIR.glob("*.pt"))
@@ -64,9 +64,9 @@ for path in available_models:
     stem = path.stem
     label = stem.replace("_", " ").title()
     if stem == best_model_name:
-        label = f"{label} (Recommended)"
+        label = f"{label} (Final Model)"
     elif stem == "custom_cnn":
-        label = f"{label} (Baseline)"
+        label = f"{label} (Comparison Model)"
     model_labels.append(label)
     model_lookup[label] = path
 
@@ -84,7 +84,7 @@ if not metrics_df.empty:
     display_df = metrics_df[["model_name", "accuracy", "precision_weighted", "recall_weighted", "f1_weighted", "training_time_seconds"]]
     st.dataframe(display_df, width="stretch")
     st.caption(
-        "Use the recommended model for submission/demo purposes. "
+        "Use the final model for submission/demo purposes. "
         "The custom CNN is kept as a baseline comparison and can make visibly weaker predictions."
     )
 
@@ -131,7 +131,7 @@ if uploaded_file:
         if selected_stem == "custom_cnn":
             st.warning(
                 "This CNN is a baseline model for comparison only. "
-                "For final submission or demos, use MobileNetV3-Small (Recommended)."
+                "For final submission or demos, use MobileNetV3-Small (Final Model)."
             )
 
     with detect_tab:

@@ -1,6 +1,6 @@
 # Aerial Object Classification & Detection
 
-Complete deep learning capstone project for classifying aerial images as `bird` or `drone`, with an optional YOLOv8 object-detection extension.
+Deep learning project for classifying aerial images as `bird` or `drone`, with an optional YOLOv8 object-detection extension.
 
 ## Final Outcome
 
@@ -26,7 +26,7 @@ Complete deep learning capstone project for classifying aerial images as `bird` 
 - `artifacts/figures/*.png`
   Exported class distribution, training history, and confusion matrix plots.
 - `artifacts/Aerial_Object_Classification_Model_Report.md`
-  Ready-to-present project explanation aligned to the capstone guideline.
+  Final project explanation document.
 - `artifacts/Aerial_Object_Classification_Model_Report.pdf`
   Final PDF report for submission/review.
 - `artifacts/yolo_runs/bird_drone_detector/`
@@ -102,7 +102,7 @@ Train both classification models and regenerate comparison outputs:
 python3 run_pipeline.py
 ```
 
-Generate the capstone explanation report:
+Project explanation report:
 
 ```bash
 See `artifacts/Aerial_Object_Classification_Model_Report.md` and `artifacts/Aerial_Object_Classification_Model_Report.pdf`
