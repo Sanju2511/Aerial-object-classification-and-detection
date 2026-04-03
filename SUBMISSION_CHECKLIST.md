@@ -24,8 +24,6 @@ Status: Complete
 - Main training pipeline: `run_pipeline.py`
 - Classification training module: `src/aerial_object_classification/train.py`
 - Detection training module: `src/aerial_object_classification/train_detection.py`
-- Report generator: `generate_submission_report.py`
-- Notebook generator: `generate_submission_notebook.py`
 - Final notebook: `Aerial_Object_Classification_Final_Submission.ipynb`
 
 Status: Complete

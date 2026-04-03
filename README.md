@@ -17,20 +17,18 @@ Complete deep learning capstone project for classifying aerial images as `bird` 
   Streamlit application for Bird vs Drone image classification.
 - `run_pipeline.py`
   Reproducible training pipeline for the two classification models.
-- `generate_submission_report.py`
-  Creates the capstone explanation report in Markdown format.
 - `src/aerial_object_classification/train.py`
   Core classification training and evaluation pipeline.
 - `src/aerial_object_classification/train_detection.py`
   Optional YOLOv8 detection training entry point.
-- `export_detection_metrics.py`
-  Converts YOLO training output into a compact JSON summary for reporting.
 - `artifacts/checkpoints/*.pt`
   Saved model checkpoints for the trained classifiers.
 - `artifacts/figures/*.png`
   Exported class distribution, training history, and confusion matrix plots.
 - `artifacts/Aerial_Object_Classification_Model_Report.md`
   Ready-to-present project explanation aligned to the capstone guideline.
+- `artifacts/Aerial_Object_Classification_Model_Report.pdf`
+  Final PDF report for submission/review.
 - `artifacts/yolo_runs/bird_drone_detector/`
   Optional YOLOv8 training outputs including `best.pt`, curves, confusion matrix, and validation previews.
 
@@ -40,8 +38,6 @@ Complete deep learning capstone project for classifying aerial images as `bird` 
 Aerial Object Classification & Detection/
 ├── Aerial_Object_Classification_Final_Submission.ipynb
 ├── app.py
-├── generate_submission_notebook.py
-├── generate_submission_report.py
 ├── run_pipeline.py
 ├── requirements.txt
 ├── classification_dataset/
@@ -109,25 +105,7 @@ python3 run_pipeline.py
 Generate the capstone explanation report:
 
 ```bash
-python3 generate_submission_report.py
-```
-
-Export the optional detection metrics summary:
-
-```bash
-python3 export_detection_metrics.py
-```
-
-Export the report PDF:
-
-```bash
-python3 export_report_pdf.py
-```
-
-Generate the final notebook:
-
-```bash
-python3 generate_submission_notebook.py
+See `artifacts/Aerial_Object_Classification_Model_Report.md` and `artifacts/Aerial_Object_Classification_Model_Report.pdf`
 ```
 
 Run the Streamlit app:
