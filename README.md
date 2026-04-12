@@ -9,10 +9,10 @@ Deep learning project for classifying aerial images as `bird` or `drone`, with a
 - Test Weighted F1: `0.9629`
 - Comparison file: `artifacts/metrics/model_comparison.csv`
 
-## Deliverables
+## Project Files
 
 - `Aerial_Object_Classification_Final_Submission.ipynb`
-  Final notebook for project walkthrough, metrics review, and evaluator presentation.
+  Final notebook with the full project flow, results, and discussion.
 - `app.py`
   Streamlit application for Bird vs Drone image classification.
 - `run_pipeline.py`
@@ -30,7 +30,7 @@ Deep learning project for classifying aerial images as `bird` or `drone`, with a
 - `artifacts/Aerial_Object_Classification_Model_Report.pdf`
   Final PDF report for submission/review.
 - `artifacts/yolo_runs/bird_drone_detector/`
-  Optional YOLOv8 training outputs including `best.pt`, curves, confusion matrix, and validation previews.
+  Optional YOLOv8 training outputs including `best.pt`, result curves, confusion matrix, and sample predictions.
 
 ## Project Structure
 
@@ -124,6 +124,6 @@ python3 -m src.aerial_object_classification.train_detection --epochs 1 --imgsz 3
 
 This project can act as a first-stage screening tool in restricted-airspace monitoring, wildlife protection near airports, and defense surveillance operations. The selected MobileNet model is accurate enough to reduce false alarms while remaining light enough for interactive use.
 
-## Important Demo Note
+## Important Note
 
-The Streamlit app includes an uncertainty safeguard for classification outputs. If the top predicted class has confidence below `75%`, the app flags the image as **uncertain** and recommends manual review instead of presenting it as a fully reliable decision. This helps reduce misleading predictions on difficult silhouette-style images.
+Some bird and drone images are easy to confuse, especially dark silhouettes against the sky. To avoid overconfident wrong predictions in the app, classification results below `75%` confidence are shown as **uncertain** and treated as manual-review cases.

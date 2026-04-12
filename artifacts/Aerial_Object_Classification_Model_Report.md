@@ -5,12 +5,12 @@ Aerial surveillance systems need to distinguish birds from drones to reduce fals
 A reliable classifier helps route potential intrusions for faster human review while avoiding unnecessary escalation caused by harmless bird movement.
 
 ## Project Introduction
-This project builds an end-to-end deep learning workflow for binary image classification on aerial imagery using Bird and Drone classes.
-The work includes data preparation, model training, evaluation, saved results, and a Streamlit prediction app.
+This project focuses on a binary image classification task on aerial images with two classes: Bird and Drone.
+The work includes data preparation, model training, evaluation, saved outputs, and a simple Streamlit prediction app.
 
 ## Objective
-The objective is to classify aerial objects accurately and compare a custom CNN with a transfer-learning-based architecture to select the most deployment-ready model.
-The selected model should balance generalization quality, training efficiency, and usability in an interactive inference app.
+The main objective was to build a model that can separate birds and drones as accurately as possible from aerial images.
+I also compared a custom CNN with a transfer learning model to decide which one was better for final use.
 
 ## Data Preprocessing
 Images were resized to 224x224, normalized with ImageNet statistics, and organized using folder-based train, validation, and test splits.
@@ -21,8 +21,8 @@ The dataset is nearly balanced across Bird and Drone classes, so no heavy imbala
 Separate train, validation, and test folders reduce leakage risk and support honest model comparison.
 
 ## Feature Engineering
-No manual tabular feature engineering was used because the models learn visual features directly from pixels.
-Instead, augmentation acted as representation engineering by exposing the models to realistic spatial and brightness variation.
+There was no manual feature engineering in the usual tabular sense because the models learn directly from image pixels.
+Instead, data augmentation helped the model see more variation in angle, lighting, and object appearance.
 
 ## Statistical Significance / Validation Logic
 A dedicated validation split and a final untouched test split were used to compare models consistently.
@@ -48,12 +48,12 @@ It was selected because it produced the strongest balance between classification
 | custom_cnn | 0.7907 | 0.8017 | 0.7907 | 0.7844 | 3 | 371.61 |
 
 ## Conclusion
-The project demonstrates that aerial object classification can be packaged as a clean, reproducible deep learning workflow with deployable inference support.
-The final model provides a strong starting point for surveillance-focused decision support where quick separation of birds and drones matters.
+This project shows that the bird vs drone classification task can be handled well with transfer learning on this dataset.
+The final MobileNet model gives strong results and works well enough for a practical demo application.
 
 ## Deployment Safeguard
-A confidence-based safeguard was added to the Streamlit app so low-confidence classification outputs are flagged as uncertain instead of being presented as fully reliable decisions.
-This is especially useful for difficult silhouette-against-sky images where even the best classifier can still struggle.
+A simple confidence rule was added to the Streamlit app so low-confidence predictions are flagged for manual review.
+This is useful for difficult silhouette images where the model can still get confused.
 
 ## Business Suggestion / Solution
 Deploy the selected model as a first-stage screening tool in restricted airspace monitoring workflows to reduce manual review volume and speed up alert prioritization.

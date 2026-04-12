@@ -15,7 +15,7 @@ Status: Complete
 - App entry point: `app.py`
 - Supports image classification from saved PyTorch checkpoints
 - Supports optional YOLOv8 detection using trained weights
-- Includes an uncertainty safeguard for low-confidence classification outputs
+- Includes a manual-review rule for low-confidence classification outputs
 
 Status: Complete
 
@@ -65,4 +65,4 @@ Status: Complete
 
 - The Streamlit app imports successfully and is ready to run locally with `python3 -m streamlit run app.py`.
 - Port binding could not be tested inside the sandboxed environment, but the app code and model-loading path were validated.
-- The notebook has been arranged in the same detailed style as the earlier project submissions.
+- The notebook has been written in the same detailed style as the earlier project submissions.

@@ -43,7 +43,7 @@ st.write(
     "If YOLOv8 detection weights are available, you can also run bounding-box detection."
 )
 st.caption(
-    f"In the classification tab, predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are marked for manual review."
+    f"In the classification tab, predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are marked as uncertain and should be checked manually."
 )
 
 available_models = sorted(CHECKPOINTS_DIR.glob("*.pt"))
@@ -130,7 +130,7 @@ if uploaded_file:
                 )
         if selected_stem == "custom_cnn":
             st.warning(
-                "This CNN is a baseline model for comparison only. "
+                "This CNN is included mainly for model comparison. "
                 "For final submission or demos, use MobileNetV3-Small (Final Model)."
             )
 
