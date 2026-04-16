@@ -43,7 +43,7 @@ st.write(
     "If YOLOv8 detection weights are available, you can also run bounding-box detection."
 )
 st.caption(
-    f"In the classification tab, predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are marked as uncertain and should be checked manually."
+    f"In the classification tab, predictions below {UNCERTAINTY_THRESHOLD:.0%} confidence are marked as uncertain and should be checked."
 )
 
 available_models = sorted(CHECKPOINTS_DIR.glob("*.pt"))
@@ -64,9 +64,9 @@ for path in available_models:
     stem = path.stem
     label = stem.replace("_", " ").title()
     if stem == best_model_name:
-        label = f"{label} (Final Model)"
+        label = f"{label} (Main)"
     elif stem == "custom_cnn":
-        label = f"{label} (Comparison Model)"
+        label = f"{label} (Comparison)"
     model_labels.append(label)
     model_lookup[label] = path
 
@@ -84,7 +84,7 @@ if not metrics_df.empty:
     display_df = metrics_df[["model_name", "accuracy", "precision_weighted", "recall_weighted", "f1_weighted", "training_time_seconds"]]
     st.dataframe(display_df, width="stretch")
     st.caption(
-        "Use the final model for submission/demo purposes. "
+        "Use the main model for submission/demo purposes. "
         "The custom CNN is kept as a baseline comparison and can make visibly weaker predictions."
     )
 
@@ -114,7 +114,7 @@ if uploaded_file:
                 f"Uncertain result: the model leans toward {predicted_label.title()} "
                 f"but confidence is only {confidence:.2%}, which is below the {UNCERTAINTY_THRESHOLD:.0%} review threshold."
             )
-            st.info("Recommendation: treat this as a manual-review case instead of a final automatic decision.")
+            st.info("Recommendation: treat this as a review case instead of a final automatic decision.")
         else:
             st.success(f"Prediction: {predicted_label.title()} ({confidence:.2%} confidence)")
         st.subheader("Class Probabilities")
@@ -131,7 +131,7 @@ if uploaded_file:
         if selected_stem == "custom_cnn":
             st.warning(
                 "This CNN is included mainly for model comparison. "
-                "For final submission or demos, use MobileNetV3-Small (Final Model)."
+                "For final submission or demos, use MobileNetV3-Small (Main)."
             )
 
     with detect_tab:

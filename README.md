@@ -126,4 +126,4 @@ This project can act as a first-stage screening tool in restricted-airspace moni
 
 ## Important Note
 
-Some bird and drone images are easy to confuse, especially dark silhouettes against the sky. To avoid overconfident wrong predictions in the app, classification results below `75%` confidence are shown as **uncertain** and treated as manual-review cases.
+Some bird and drone images are easy to confuse, especially dark silhouettes against the sky. To avoid overconfident wrong predictions in the app, classification results below `75%` confidence are shown as **uncertain** and treated as cases that need checking.

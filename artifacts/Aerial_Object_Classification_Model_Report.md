@@ -6,11 +6,11 @@ A reliable classifier helps route potential intrusions for faster human review w
 
 ## Project Introduction
 This project focuses on a binary image classification task on aerial images with two classes: Bird and Drone.
-The work includes data preparation, model training, evaluation, saved outputs, and a simple Streamlit prediction app.
+The work includes data preparation, model training, evaluation, saved outputs, and a simple Streamlit app.
 
 ## Objective
 The main objective was to build a model that can separate birds and drones as accurately as possible from aerial images.
-I also compared a custom CNN with a transfer learning model to decide which one was better for final use.
+For comparison, both a custom CNN and a transfer learning model were trained and evaluated.
 
 ## Data Preprocessing
 Images were resized to 224x224, normalized with ImageNet statistics, and organized using folder-based train, validation, and test splits.
@@ -52,7 +52,7 @@ This project shows that the bird vs drone classification task can be handled wel
 The final MobileNet model gives strong results and works well enough for a practical demo application.
 
 ## Deployment Safeguard
-A simple confidence rule was added to the Streamlit app so low-confidence predictions are flagged for manual review.
+A simple confidence rule was added to the Streamlit app so low-confidence predictions are flagged for review.
 This is useful for difficult silhouette images where the model can still get confused.
 
 ## Business Suggestion / Solution
